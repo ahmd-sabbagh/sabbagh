@@ -1,0 +1,21 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "experience": "Experience",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "name": "Ahmed Elsabbagh",
+    "title": "Frontend Developer",
+    "description": "I build clean, fast, and scalable web applications using Next.js and TypeScript.",
+    "cta_primary": "Download CV",
+    "cta_secondary": "Contact Me"
+  },
+  "about": {
+    "tag": "About",
+    "title": "Who I Am",
+    "text": "Frontend developer focused on building clean, fast, and scalable web interfaces."
+  }
+}
